@@ -1,0 +1,14 @@
+# Python junk
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Local Data (Crucial!)
+telco_vector_db/
+temp_*.pdf
+temp_*.docx
+
+# OS metadata
+.DS_Store
+Thumbs.db
